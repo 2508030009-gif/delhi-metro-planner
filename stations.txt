@@ -1,0 +1,76 @@
+1|Dwarka Sector 21|Blue Line|05:00|23:30|Dwarka City Centre, Vegas Mall Dwarka, Sector 21 Local Market
+2|Dwarka Sector 14|Blue Line|05:00|23:30|Dwarka Sector 14 Market, Local Grocery Market
+3|Dwarka Sector 12|Blue Line|05:00|23:30|Dwarka Sector 12 Market, Daily Needs Shops
+4|Dwarka Sector 9|Blue Line|05:00|23:30|Dwarka Sector 9 Market, Neighborhood Stores
+5|Dwarka Mor|Blue Line|05:00|23:30|Dwarka Mor Market, Street Food Stalls
+6|Uttam Nagar East|Blue Line|05:00|23:30|Uttam Nagar Main Market, Local Garment Shops
+7|Janakpuri East|Blue Line|05:00|23:30|Janakpuri District Centre, Unity One Mall Janakpuri
+8|Tilak Nagar|Blue Line|05:00|23:30|Tilak Nagar Market, Jail Road Electronics & Furniture Shops
+9|Subhash Nagar|Blue Line|05:00|23:30|Pacific Mall Subhash Nagar, Ajay Enclave Market
+10|Rajouri Garden|Blue/Pink Line|05:00|23:30|Pacific Mall, City Square Mall, Rajouri Main Market, Westside, Lifestyle
+11|Moti Nagar|Blue Line|05:00|23:30|Moti Nagar Market, Local Furniture Stores
+12|Karol Bagh|Blue Line|05:00|23:30|Karol Bagh Market, Ajmal Khan Road, Gaffar Market (electronics), Roshan Di Kulfi
+13|Ramakrishna Ashram Marg|Blue Line|05:00|23:30|Paharganj Main Bazaar, Backpacker Cafes, Cheap Hotels
+14|Rajiv Chowk|Blue/Yellow Line|05:00|23:30|Connaught Place, Palika Bazaar, Janpath Market, H&M, Zara, Starbucks CP
+15|Barakhamba Road|Blue Line|05:00|23:30|Barakhamba Road Business District, Modern School, Office Complexes
+16|Mandi House|Blue Line|05:00|23:30|Bengali Market (chole bhature & sweets), Theatre Area, Shri Ram Centre
+17|Pragati Maidan|Blue Line|05:00|23:30|Pragati Maidan Exhibition Centre, Bhairon Marg Food Stalls
+18|Akshardham|Blue Line|05:00|23:30|Akshardham Temple, Food Court at Akshardham Complex
+19|Yamuna Bank|Blue Line|05:00|23:30|Yamuna Bank Area, Riverfront Walks (not many shops)
+20|IP Extension|Blue Line|05:00|23:30|IP Extension Residential Market, Local Grocery & Chemists
+21|Anand Vihar|Blue Line|05:00|23:30|Anand Vihar ISBT, Wave Mall (nearby), Railway Station Shops
+22|Kaushambi|Blue Line|05:00|23:30|Kaushambi Mall Area, Pacific Mall (Kaushambi)
+23|Vaishali|Blue Line|05:00|23:30|Mahagun Metro Mall, Vaishali Sector 4 Market
+
+24|Samaypur Badli|Yellow Line|05:00|23:30|Samaypur Industrial Area, Small Local Markets
+25|Rohini Sector 18,19|Yellow Line|05:00|23:30|Rohini Sector 18/19 Market, Local Food Joints
+26|Rithala|Yellow Line|05:00|23:30|Rithala M2K Rohini Mall, Food Court, Cinema
+27|Netaji Subhash Place|Yellow/Pink Line|05:00|23:30|NSP Food Hub (chole bhature, momos), Office Complex, Delhi Haat NSP (if open)
+28|Kashmere Gate|Yellow Line|05:00|23:30|ISBT, Old Delhi Access, St. James Church, Heritage Shops
+29|Civil Lines|Yellow Line|05:00|23:30|Civil Lines Area, Hudson Lane Nearby (via DU North Campus)
+30|Vidhan Sabha|Yellow Line|05:00|23:30|Delhi Vidhan Sabha, Administrative Buildings
+31|Vishwavidyalaya|Yellow Line|05:00|23:30|North Campus DU, Hudson Lane Cafes, KNags (Kamla Nagar Market)
+32|GTB Nagar|Yellow Line|05:00|23:30|Hudson Lane Cafes (Big Yellow Door, Rico’s), North Campus Hangouts
+33|Model Town|Yellow Line|05:00|23:30|Model Town Main Market, Local Eateries
+34|Azadpur|Yellow/Pink Line|05:00|23:30|Azadpur Mandi (wholesale fruits/veg), Local Street Food
+35|Chandni Chowk|Yellow Line|05:00|23:30|Red Fort, Paranthe Wali Gali, Kinari Bazaar, Dariba Kalan (silver/jewellery), Karim’s Jama Masjid
+36|New Delhi|Yellow Line|05:00|23:30|Paharganj Market, Ajmeri Gate, Small Hotels & Cafes
+37|Patel Chowk|Yellow Line|05:00|23:30|Jantar Mantar, Gole Market, State Emporia on Baba Kharak Singh Marg
+38|Central Secretariat|Yellow Line|05:00|23:30|India Gate, Rashtrapati Bhavan (view from afar), Rajpath Lawns
+39|Udyog Bhawan|Yellow Line|05:00|23:30|Udyog Bhawan Offices, Rajpath Nearby
+40|Lok Kalyan Marg|Yellow Line|05:00|23:30|Lok Kalyan Marg Area, Embassy Roads
+41|Jor Bagh|Yellow Line|05:00|23:30|Lodhi Colony, Safdarjung Tomb (nearby), Lodhi Art District
+42|INA|Yellow/Pink Line|05:00|23:30|Dilli Haat INA (handicrafts, food stalls), INA Market, Sarojini Nagar Market (bargain clothes)
+43|AIIMS|Yellow Line|05:00|23:30|AIIMS Hospital, Safdarjung Hospital, Nearby PG & Food Joints
+44|Green Park|Yellow Line|05:00|23:30|Green Park Market, Yusuf Sarai Eateries, Evergreen Sweet House
+45|Hauz Khas|Yellow Line|05:00|23:30|Hauz Khas Village (cafes & boutiques), Deer Park, HK Fort Ruins
+46|Malviya Nagar|Yellow Line|05:00|23:30|Malviya Nagar Market, Local Street Food, Sweets Shops
+47|Saket|Yellow Line|05:00|23:30|Select Citywalk Mall, DLF Avenue Saket, PVR Anupam, MGF Metropolitan Saket
+48|Qutub Minar|Yellow Line|05:00|23:30|Qutub Minar Complex, Mehrauli Archaeological Park, Mehrauli Bazaar
+49|Chhattarpur|Yellow Line|05:00|23:30|Chhattarpur Temple, Local Flower Shops, Farmhouses Area
+50|Ghitorni|Yellow Line|05:00|23:30|Ghitorni Furniture Stores, Garden & Nursery Shops
+51|Arjan Garh|Yellow Line|05:00|23:30|Arjan Garh Area, Farmhouse Belt
+52|Guru Dronacharya|Yellow Line|05:00|23:30|DLF Cyber City (via auto), Corporate Offices
+53|Sikandarpur|Yellow Line|05:00|23:30|Sikandarpur Market, Access to Rapid Metro, Nearby Malls (DLF City Centre)
+54|MG Road|Yellow Line|05:00|23:30|MG Road Malls (MGF Metropolitan, DT City Centre), Restaurants
+55|IFFCO Chowk|Yellow Line|05:00|23:30|IFFCO Chowk Offices, Cyber Hub (short cab ride), Shopping Areas
+56|HUDA City Centre|Yellow Line|05:00|23:30|Leisure Valley Park Gurgaon, Sector 29 Pubs & Restaurants
+
+57|Khan Market|Violet Line|05:00|23:30|Khan Market (bookshops, cafes), Big Chill Café, Lodhi Garden Nearby
+58|Nehru Place|Violet Line|05:00|23:30|Nehru Place IT Market (laptops, mobiles), Epicuria Food Court, Chroma/Computer Shops
+
+59|Majlis Park|Pink Line|05:00|23:30|Majlis Park Area, Local Shops
+60|Azadpur Pink|Pink Line|05:00|23:30|Azadpur Mandi (Pink Side), Nearby Food Stalls
+61|Netaji Subhash Place Pink|Pink Line|05:00|23:30|NSP Food Street, Office Complexes, Shopping Plazas
+62|Shakurpur|Pink Line|05:00|23:30|Shakurpur Residential Area, Local Markets
+63|Punjabi Bagh West|Pink Line|05:00|23:30|Punjabi Bagh Club Area, Punjabi Bagh West Market
+64|Rajouri Garden Pink|Pink Line|05:00|23:30|Rajouri Garden (Pink Level), Access to Pacific Mall, Rajouri Main Market
+65|Mayapuri|Pink Line|05:00|23:30|Mayapuri Industrial Area, Auto Parts Market
+66|Naraina Vihar|Pink Line|05:00|23:30|Naraina Industrial Area, Local Dhaba-style Eateries
+67|Delhi Cantt|Pink Line|05:00|23:30|Delhi Cantonment Area, Army Cantonment Shops, Local CSD Markets
+68|Durgabai Deshmukh South Campus|Pink Line|05:00|23:30|South Campus DU, Satya Niketan Cafes & PGs
+69|Sarojini Nagar Pink|Pink Line|05:00|23:30|Sarojini Nagar Market (cheap clothes, export surplus), Street Food
+70|INA Pink|Pink Line|05:00|23:30|INA Pink Level, Dilli Haat (handicrafts & food), INA Vegetable Market
+71|Lajpat Nagar Pink|Pink Line|05:00|23:30|Lajpat Nagar Central Market, Garment Shops, Amar Colony Eateries
+72|Mayur Vihar Phase 1|Pink Line|05:00|23:30|Mayur Vihar Phase 1 Market, Local Bakeries, Residential Shops
+73|Mayur Vihar Pocket 1|Pink Line|05:00|23:30|Pocket 1 Market, Local Street Food
